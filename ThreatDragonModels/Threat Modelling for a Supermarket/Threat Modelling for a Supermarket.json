@@ -723,11 +723,11 @@
           },
           {
             "position": {
-              "x": 590,
-              "y": 75
+              "x": 630,
+              "y": 80
             },
             "size": {
-              "width": 170,
+              "width": 110,
               "height": 100
             },
             "attrs": {
@@ -839,15 +839,18 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
-            }
+            },
+            "children": [
+              "9aaa5840-fe65-45c9-a14a-e921b9fcb59c"
+            ]
           },
           {
             "position": {
-              "x": 595,
+              "x": 625,
               "y": 210
             },
             "size": {
-              "width": 160,
+              "width": 120,
               "height": 100
             },
             "attrs": {
@@ -1200,6 +1203,105 @@
               "threats": []
             },
             "zIndex": 10
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Checkout request and \nloyalty ID check",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Checkout request and \nloyalty ID check"
+            ],
+            "id": "c35fbb4e-b6ac-4bf6-a187-4c08a4418b08",
+            "source": {
+              "cell": "5574e175-0c1e-48dd-931a-f25ef54e7d1f",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "target": {
+              "cell": "e8931e9c-a4ac-41c2-8ff4-8d12d2a46d83",
+              "port": "5a0010bf-454d-438e-9798-0bac5e31a5ca"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Checkout and lookup \nresponse",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Checkout and lookup \nresponse"
+            ],
+            "id": "7f30aa65-549d-4278-9029-0f7c868b2239",
+            "source": {
+              "cell": "e8931e9c-a4ac-41c2-8ff4-8d12d2a46d83",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "target": {
+              "cell": "5574e175-0c1e-48dd-931a-f25ef54e7d1f",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "vertices": [
+              {
+                "x": 520,
+                "y": 160
+              }
+            ]
           },
           {
             "position": {
