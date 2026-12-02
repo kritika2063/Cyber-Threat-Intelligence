@@ -255,8 +255,8 @@
           },
           {
             "position": {
-              "x": 260,
-              "y": 288
+              "x": 1520,
+              "y": 772
             },
             "size": {
               "width": 120,
@@ -372,8 +372,8 @@
           },
           {
             "position": {
-              "x": 260,
-              "y": 386
+              "x": 1520,
+              "y": 660
             },
             "size": {
               "width": 120,
@@ -1475,8 +1475,8 @@
             },
             "vertices": [
               {
-                "x": 1520,
-                "y": 180
+                "x": 1500,
+                "y": 200
               }
             ]
           },
@@ -1730,12 +1730,180 @@
             },
             "vertices": [
               {
-                "x": 790,
-                "y": 440
+                "x": 780,
+                "y": 496
               },
               {
                 "x": 920,
-                "y": 496
+                "y": 550
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Payment Status / Confirmation",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Payment Status / Confirmation"
+            ],
+            "id": "effb4db8-6dcd-4b8d-89b8-e14496928241",
+            "source": {
+              "cell": "12e56ae5-974b-4be4-8dc7-aeba476efcb2",
+              "port": "63e0202c-4c4e-444d-9d9b-4d8da194fdce"
+            },
+            "target": {
+              "cell": "e8931e9c-a4ac-41c2-8ff4-8d12d2a46d83",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "vertices": [
+              {
+                "x": 890,
+                "y": 460
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Transaction Reconciliation Data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Transaction Reconciliation Data"
+            ],
+            "id": "603cf7c5-8f06-45b7-8444-080ff0ff9e1a",
+            "source": {
+              "cell": "9c959a35-1f35-4648-8816-0dc6bd50a553",
+              "port": "ff6a7bae-0f7a-4945-8120-bd811795b588"
+            },
+            "target": {
+              "cell": "12e56ae5-974b-4be4-8dc7-aeba476efcb2",
+              "port": "c04bd8b1-251d-4db2-ba81-2ead39db27f2"
+            },
+            "vertices": [
+              {
+                "x": 1840,
+                "y": 470
+              },
+              {
+                "x": 1840,
+                "y": 540
+              },
+              {
+                "x": 1780,
+                "y": 560
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "VAT Submission Response",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "VAT Submission Response"
+            ],
+            "id": "53a18f87-9493-467b-974d-278f55e93610",
+            "source": {
+              "cell": "5edd3117-36b8-4424-bd33-30d55af3ab2d",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "target": {
+              "cell": "9c959a35-1f35-4648-8816-0dc6bd50a553",
+              "port": "1813da8c-f265-4ba5-88fa-974d32882572"
+            },
+            "vertices": [
+              {
+                "x": 1850,
+                "y": 690
+              },
+              {
+                "x": 1880,
+                "y": 610
               }
             ]
           },
@@ -2105,8 +2273,8 @@
           },
           {
             "position": {
-              "x": 1593,
-              "y": 100
+              "x": 1780,
+              "y": 110
             },
             "size": {
               "width": 120,
@@ -2601,8 +2769,8 @@
           },
           {
             "position": {
-              "x": 1290,
-              "y": 446
+              "x": 1420,
+              "y": 510
             },
             "size": {
               "width": 110,
@@ -2718,6 +2886,62 @@
               "privilegeLevel": "",
               "threats": []
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 19,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Verified Payment Transaction",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Verified Payment Transaction"
+            ],
+            "id": "a767b656-9026-4a87-833e-187dd3acf4d3",
+            "source": {
+              "cell": "12e56ae5-974b-4be4-8dc7-aeba476efcb2",
+              "port": "c04bd8b1-251d-4db2-ba81-2ead39db27f2"
+            },
+            "target": {
+              "cell": "9c959a35-1f35-4648-8816-0dc6bd50a553",
+              "port": "ff6a7bae-0f7a-4945-8120-bd811795b588"
+            },
+            "vertices": [
+              {
+                "x": 1730,
+                "y": 530
+              },
+              {
+                "x": 1750,
+                "y": 350
+              }
+            ]
           }
         ],
         "description": "Data flow diagram"
