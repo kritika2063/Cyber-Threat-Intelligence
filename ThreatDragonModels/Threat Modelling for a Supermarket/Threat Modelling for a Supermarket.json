@@ -21,6 +21,39 @@
         "cells": [
           {
             "position": {
+              "x": 220,
+              "y": 50
+            },
+            "size": {
+              "width": 200,
+              "height": 160
+            },
+            "attrs": {
+              "label": {
+                "text": "Customer Edge"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "ff1465d8-31a6-48fb-97d4-c1f13c314a9a",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Customer Edge",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "c35fbb4e-b6ac-4bf6-a187-4c08a4418b08",
+                "b1378ac8-cbdd-4e5b-8c44-cf9a3769ea8b"
+              ],
+              "containedElements": [
+                "5574e175-0c1e-48dd-931a-f25ef54e7d1f"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": 260,
               "y": 100
             },
@@ -138,8 +171,8 @@
           },
           {
             "position": {
-              "x": 260,
-              "y": 196
+              "x": 240,
+              "y": 300
             },
             "size": {
               "width": 120,
@@ -1115,7 +1148,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "ff1465d8-31a6-48fb-97d4-c1f13c314a9a"
+              ]
             },
             "labels": [
               "Checkout request and \nloyalty ID check"
@@ -1662,7 +1697,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "ff1465d8-31a6-48fb-97d4-c1f13c314a9a"
+              ]
             },
             "labels": [
               "Check"
