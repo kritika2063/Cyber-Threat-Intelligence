@@ -68,8 +68,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "fba632b7-0b49-46c2-9773-7141711a988a",
             "zIndex": -1,
+            "id": "fba632b7-0b49-46c2-9773-7141711a988a",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "AI Agent & ERP",
@@ -87,6 +87,13 @@
                 "246fdb3d-312a-4f31-afbe-00a47c393ad5",
                 "f0ede04f-db96-4b64-a992-a1164af155ca"
               ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -105,8 +112,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "d9fda0aa-e859-461d-94cb-eab92edc6f7e",
             "zIndex": -1,
+            "id": "d9fda0aa-e859-461d-94cb-eab92edc6f7e",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Internal Role & Privilege Tiers",
@@ -139,8 +146,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "6cfc184c-2616-4f5e-aeca-aec9370de78c",
             "zIndex": -1,
+            "id": "6cfc184c-2616-4f5e-aeca-aec9370de78c",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Branch Network       ",
@@ -180,8 +187,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "788413a7-114a-4a1d-a9ed-aa7931801669",
             "zIndex": -1,
+            "id": "788413a7-114a-4a1d-a9ed-aa7931801669",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "HQ Core",
@@ -201,7 +208,8 @@
                 "06c04d21-15ab-4355-96e8-934e2e9b5185",
                 "9e3736ad-8471-42e2-93bb-d35d2f04689b",
                 "17dc0486-ffe9-4d1d-b34f-a7bbb77b62b6",
-                "978ee18f-ba81-4fb1-9f68-4c5416d9777e"
+                "978ee18f-ba81-4fb1-9f68-4c5416d9777e",
+                "aef6ff93-2c15-4fbb-b387-31b19912a3e3"
               ],
               "containedElements": [
                 "f7f415a6-afa7-4d0d-bf2a-3b01418d0ab9",
@@ -224,16 +232,16 @@
             },
             "attrs": {
               "label": {
-                "text": "External gateways and APIs"
+                "text": "External  Systems"
               }
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "aa395731-23e3-4494-bb31-e820bca8c459",
             "zIndex": -1,
+            "id": "aa395731-23e3-4494-bb31-e820bca8c459",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "External gateways and APIs",
+              "name": "External  Systems",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -243,7 +251,8 @@
                 "0d9d59f2-1d59-4fe3-bb00-a9b16e00e217",
                 "06c04d21-15ab-4355-96e8-934e2e9b5185",
                 "0bc68cdd-142f-4b4a-818f-1baec6673205",
-                "a39d92ba-aa8f-445e-acd3-b5906d243fce"
+                "a39d92ba-aa8f-445e-acd3-b5906d243fce",
+                "aef6ff93-2c15-4fbb-b387-31b19912a3e3"
               ],
               "containedElements": [
                 "e2fbfa92-d421-48ba-b858-2fb8bbc53ebd",
@@ -605,7 +614,7 @@
           },
           {
             "position": {
-              "x": 1520,
+              "x": 1530,
               "y": 660
             },
             "size": {
@@ -2610,6 +2619,10 @@
               {
                 "x": 1540,
                 "y": 370
+              },
+              {
+                "x": 1500,
+                "y": 370
               }
             ]
           },
@@ -2933,6 +2946,10 @@
               {
                 "x": 1190,
                 "y": 620
+              },
+              {
+                "x": 1490,
+                "y": 640
               }
             ]
           },
@@ -2988,6 +3005,65 @@
               {
                 "x": 910,
                 "y": 840
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Payment \nVerification Request",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
+            },
+            "labels": [
+              "Payment \nVerification Request"
+            ],
+            "id": "aef6ff93-2c15-4fbb-b387-31b19912a3e3",
+            "source": {
+              "cell": "12e56ae5-974b-4be4-8dc7-aeba476efcb2",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "target": {
+              "cell": "e2fbfa92-d421-48ba-b858-2fb8bbc53ebd",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "vertices": [
+              {
+                "x": 1515,
+                "y": 630
+              },
+              {
+                "x": 1490,
+                "y": 680
               }
             ]
           },
@@ -3854,7 +3930,7 @@
           {
             "position": {
               "x": 1460,
-              "y": 479.9999999999998
+              "y": 460
             },
             "size": {
               "width": 110,
