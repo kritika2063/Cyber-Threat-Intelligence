@@ -171,8 +171,8 @@
           },
           {
             "position": {
-              "x": 240,
-              "y": 300
+              "x": 190,
+              "y": 550
             },
             "size": {
               "width": 120,
@@ -522,8 +522,8 @@
           },
           {
             "position": {
-              "x": 260,
-              "y": 478
+              "x": 470,
+              "y": 296
             },
             "size": {
               "width": 120,
@@ -639,8 +639,8 @@
           },
           {
             "position": {
-              "x": 260,
-              "y": 570
+              "x": 470,
+              "y": 410
             },
             "size": {
               "width": 120,
@@ -2109,6 +2109,105 @@
               {
                 "x": 2130,
                 "y": 680
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Checkout \nOperations",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Checkout \nOperations"
+            ],
+            "id": "fbaaa8c4-b4a8-46a9-91d7-998b3461a7a8",
+            "source": {
+              "cell": "444936d3-16b2-40fe-8b88-f1ef25448124",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "target": {
+              "cell": "e8931e9c-a4ac-41c2-8ff4-8d12d2a46d83",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Cashier\nTransaction",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Cashier\nTransaction"
+            ],
+            "id": "a325273c-9470-4c9c-8567-3423626c8e10",
+            "source": {
+              "cell": "e8931e9c-a4ac-41c2-8ff4-8d12d2a46d83",
+              "port": "63e0202c-4c4e-444d-9d9b-4d8da194fdce"
+            },
+            "target": {
+              "cell": "b4f68cef-2d8e-4bb4-b949-a9ea856e09e3",
+              "port": "944bd630-c80a-4f36-aa90-fb6bb862a652"
+            },
+            "vertices": [
+              {
+                "x": 840,
+                "y": 60
               }
             ]
           },
