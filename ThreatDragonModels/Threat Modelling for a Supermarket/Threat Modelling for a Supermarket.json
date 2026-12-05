@@ -2057,6 +2057,62 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "06c04d21-15ab-4355-96e8-934e2e9b5185",
+            "source": {
+              "cell": "683af7be-d706-46ed-90bc-5056408258d3",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "target": {
+              "cell": "9c959a35-1f35-4648-8816-0dc6bd50a553",
+              "port": "1813da8c-f265-4ba5-88fa-974d32882572"
+            },
+            "vertices": [
+              {
+                "x": 2100,
+                "y": 782
+              },
+              {
+                "x": 2150,
+                "y": 670
+              }
+            ]
+          },
+          {
             "position": {
               "x": 595,
               "y": 600
