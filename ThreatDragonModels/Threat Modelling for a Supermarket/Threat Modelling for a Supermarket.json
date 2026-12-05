@@ -2372,12 +2372,111 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Untrusted PDF attachment",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Untrusted PDF attachment"
+            ],
+            "id": "37e478e1-27b5-4d52-a591-c4a85027639f",
+            "source": {
+              "cell": "683af7be-d706-46ed-90bc-5056408258d3",
+              "port": "e69ab96a-bde2-4957-a1af-90fb918b08ed"
+            },
+            "target": {
+              "cell": "64cadd4a-00f6-4edf-b55c-0861c5753df5",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "vertices": [
+              {
+                "x": 1030,
+                "y": 850
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "OCR Extracted Invoice",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "OCR Extracted Invoice"
+            ],
+            "id": "3815a868-497b-4841-8d14-6f7ad1e530e1",
+            "source": {
+              "cell": "64cadd4a-00f6-4edf-b55c-0861c5753df5",
+              "port": "c04bd8b1-251d-4db2-ba81-2ead39db27f2"
+            },
+            "target": {
+              "cell": "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+              "port": "5a0010bf-454d-438e-9798-0bac5e31a5ca"
+            },
+            "vertices": []
+          },
+          {
             "position": {
-              "x": 595,
-              "y": 600
+              "x": 440,
+              "y": 690
             },
             "size": {
-              "width": 160,
+              "width": 100,
               "height": 100
             },
             "attrs": {
@@ -2493,11 +2592,11 @@
           },
           {
             "position": {
-              "x": 595,
-              "y": 732
+              "x": 810,
+              "y": 690
             },
             "size": {
-              "width": 160,
+              "width": 100,
               "height": 100
             },
             "attrs": {
@@ -3109,8 +3208,8 @@
           },
           {
             "position": {
-              "x": 780,
-              "y": 810
+              "x": 1113,
+              "y": 710
             },
             "size": {
               "width": 120,
