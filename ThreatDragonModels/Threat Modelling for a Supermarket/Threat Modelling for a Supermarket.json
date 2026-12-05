@@ -1722,17 +1722,7 @@
                 "x": 530,
                 "y": 180
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -2576,6 +2566,58 @@
               {
                 "x": 890,
                 "y": 750
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "ERP Purchase order and \nInvoice Record",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "ERP Purchase order and \nInvoice Record"
+            ],
+            "id": "17dc0486-ffe9-4d1d-b34f-a7bbb77b62b6",
+            "source": {
+              "cell": "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+              "port": "63e0202c-4c4e-444d-9d9b-4d8da194fdce"
+            },
+            "target": {
+              "cell": "9c959a35-1f35-4648-8816-0dc6bd50a553",
+              "port": "ff6a7bae-0f7a-4945-8120-bd811795b588"
+            },
+            "vertices": [
+              {
+                "x": 1360,
+                "y": 520
               }
             ]
           },
