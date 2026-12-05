@@ -166,6 +166,95 @@
           },
           {
             "position": {
+              "x": 1262,
+              "y": 29.9999999999998
+            },
+            "size": {
+              "width": 800,
+              "height": 410
+            },
+            "attrs": {
+              "label": {
+                "text": "HQ Core"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "788413a7-114a-4a1d-a9ed-aa7931801669",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "HQ Core",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "0ac85f51-fc46-413d-98e4-c374c1a186ae",
+                "cc88182b-d12c-4f80-9fed-38bde7163f41",
+                "603cf7c5-8f06-45b7-8444-080ff0ff9e1a",
+                "789b1f7c-5085-493e-9d75-547ec477b966",
+                "33e70d9a-be74-4ab1-85b7-ecad757a1950",
+                "0d9d59f2-1d59-4fe3-bb00-a9b16e00e217",
+                "06c04d21-15ab-4355-96e8-934e2e9b5185",
+                "9e3736ad-8471-42e2-93bb-d35d2f04689b",
+                "17dc0486-ffe9-4d1d-b34f-a7bbb77b62b6",
+                "978ee18f-ba81-4fb1-9f68-4c5416d9777e",
+                "a767b656-9026-4a87-833e-187dd3acf4d3"
+              ],
+              "containedElements": [
+                "f7f415a6-afa7-4d0d-bf2a-3b01418d0ab9",
+                "79659dc0-c651-4041-a469-1c58fc1b7600",
+                "9c959a35-1f35-4648-8816-0dc6bd50a553",
+                "d79065c6-5617-48e6-b86f-d2ace8062170"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 1250,
+              "y": 460
+            },
+            "size": {
+              "width": 470,
+              "height": 380
+            },
+            "attrs": {
+              "label": {
+                "text": "External gateways and APIs"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "aa395731-23e3-4494-bb31-e820bca8c459",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "External gateways and APIs",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "f5cfbea2-0027-4799-bcfe-6f74eabadda6",
+                "effb4db8-6dcd-4b8d-89b8-e14496928241",
+                "603cf7c5-8f06-45b7-8444-080ff0ff9e1a",
+                "789b1f7c-5085-493e-9d75-547ec477b966",
+                "33e70d9a-be74-4ab1-85b7-ecad757a1950",
+                "0d9d59f2-1d59-4fe3-bb00-a9b16e00e217",
+                "06c04d21-15ab-4355-96e8-934e2e9b5185",
+                "ae27ec94-9786-4945-9e4b-13a25db5bcbe",
+                "0bc68cdd-142f-4b4a-818f-1baec6673205",
+                "a767b656-9026-4a87-833e-187dd3acf4d3"
+              ],
+              "containedElements": [
+                "e2fbfa92-d421-48ba-b858-2fb8bbc53ebd",
+                "683af7be-d706-46ed-90bc-5056408258d3",
+                "5edd3117-36b8-4424-bd33-30d55af3ab2d",
+                "12e56ae5-974b-4be4-8dc7-aeba476efcb2"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": 260,
               "y": 100
             },
@@ -1518,7 +1607,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -1666,7 +1756,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -1878,7 +1969,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
               ]
             },
             "labels": [
@@ -1936,7 +2028,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
               ]
             },
             "labels": [
@@ -1952,6 +2045,10 @@
               "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
             },
             "vertices": [
+              {
+                "x": 1280,
+                "y": 500
+              },
               {
                 "x": 890,
                 "y": 460
@@ -1989,7 +2086,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
             },
             "labels": [
               "Transaction Reconciliation Data"
@@ -2049,7 +2149,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
             },
             "labels": [
               "\tVAT Invoice Submission"
@@ -2105,7 +2208,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
             },
             "labels": [
               "VAT Submission Response"
@@ -2161,7 +2267,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
             },
             "labels": [
               "Purchase Order"
@@ -2217,7 +2326,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
             },
             "labels": [
               "Supplier Invoice\nand delivery information"
@@ -2376,7 +2488,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "d9fda0aa-e859-461d-94cb-eab92edc6f7e"
+                "d9fda0aa-e859-461d-94cb-eab92edc6f7e",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -2628,7 +2741,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "fba632b7-0b49-46c2-9773-7141711a988a"
+                "fba632b7-0b49-46c2-9773-7141711a988a",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
               ]
             },
             "labels": [
@@ -2734,7 +2848,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "fba632b7-0b49-46c2-9773-7141711a988a"
+                "fba632b7-0b49-46c2-9773-7141711a988a",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -2788,7 +2903,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "fba632b7-0b49-46c2-9773-7141711a988a"
+                "fba632b7-0b49-46c2-9773-7141711a988a",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -2850,7 +2966,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "fba632b7-0b49-46c2-9773-7141711a988a"
+                "fba632b7-0b49-46c2-9773-7141711a988a",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
               ]
             },
             "labels": [
@@ -3883,7 +4000,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "788413a7-114a-4a1d-a9ed-aa7931801669",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
             },
             "labels": [
               "Verified Payment Transaction"
