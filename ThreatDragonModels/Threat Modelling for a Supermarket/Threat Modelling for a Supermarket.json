@@ -87,13 +87,6 @@
                 "246fdb3d-312a-4f31-afbe-00a47c393ad5",
                 "f0ede04f-db96-4b64-a992-a1164af155ca"
               ]
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -2085,7 +2078,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Transaction Reconciliation Data",
+              "name": "Transaction \nReconciliation Data",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2099,7 +2092,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Transaction Reconciliation Data"
+              "Transaction \nReconciliation Data"
             ],
             "id": "603cf7c5-8f06-45b7-8444-080ff0ff9e1a",
             "source": {
@@ -2112,16 +2105,16 @@
             },
             "vertices": [
               {
-                "x": 1840,
-                "y": 470
+                "x": 1860,
+                "y": 430
               },
               {
-                "x": 1840,
-                "y": 540
+                "x": 1860,
+                "y": 500
               },
               {
-                "x": 1780,
-                "y": 560
+                "x": 1800,
+                "y": 520
               }
             ]
           },
@@ -2204,7 +2197,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "VAT Submission Response",
+              "name": "VAT Submission \nResponse",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2221,7 +2214,7 @@
               ]
             },
             "labels": [
-              "VAT Submission Response"
+              "VAT Submission \nResponse"
             ],
             "id": "33e70d9a-be74-4ab1-85b7-ecad757a1950",
             "source": {
@@ -2293,11 +2286,11 @@
             },
             "vertices": [
               {
-                "x": 2070,
-                "y": 690
+                "x": 2020,
+                "y": 660
               },
               {
-                "x": 2000,
+                "x": 1970,
                 "y": 782
               }
             ]
@@ -2352,12 +2345,12 @@
             },
             "vertices": [
               {
-                "x": 2070,
+                "x": 2060,
                 "y": 782
               },
               {
-                "x": 2130,
-                "y": 680
+                "x": 2090,
+                "y": 670
               }
             ]
           },
@@ -3059,7 +3052,7 @@
             "vertices": [
               {
                 "x": 1515,
-                "y": 630
+                "y": 650
               },
               {
                 "x": 1490,
@@ -4095,15 +4088,19 @@
             "vertices": [
               {
                 "x": 1730,
-                "y": 530
+                "y": 510
               },
               {
-                "x": 1760,
-                "y": 490
+                "x": 1770,
+                "y": 480
               },
               {
-                "x": 1780,
-                "y": 350
+                "x": 1790,
+                "y": 410
+              },
+              {
+                "x": 1810,
+                "y": 310
               }
             ]
           }
