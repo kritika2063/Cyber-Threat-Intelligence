@@ -2622,6 +2622,66 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "ERP Validation Result",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "ERP Validation Result"
+            ],
+            "id": "978ee18f-ba81-4fb1-9f68-4c5416d9777e",
+            "source": {
+              "cell": "9c959a35-1f35-4648-8816-0dc6bd50a553",
+              "port": "ff6a7bae-0f7a-4945-8120-bd811795b588"
+            },
+            "target": {
+              "cell": "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+              "port": "c04bd8b1-251d-4db2-ba81-2ead39db27f2"
+            },
+            "vertices": [
+              {
+                "x": 1430,
+                "y": 520
+              },
+              {
+                "x": 1180,
+                "y": 640
+              },
+              {
+                "x": 1030,
+                "y": 660
+              }
+            ]
+          },
+          {
             "position": {
               "x": 270,
               "y": 670
@@ -3483,8 +3543,8 @@
           },
           {
             "position": {
-              "x": 1420,
-              "y": 510
+              "x": 1450,
+              "y": 500
             },
             "size": {
               "width": 110,
