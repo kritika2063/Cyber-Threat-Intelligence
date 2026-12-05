@@ -54,7 +54,7 @@
           },
           {
             "position": {
-              "x": 225.99999999999955,
+              "x": 235.99999999999955,
               "y": 579.9999999999998
             },
             "size": {
@@ -165,12 +165,12 @@
           },
           {
             "position": {
-              "x": 1262,
-              "y": 29.9999999999998
+              "x": 1241.9999999999995,
+              "y": 30.00000000000034
             },
             "size": {
-              "width": 800,
-              "height": 410
+              "width": 810,
+              "height": 560
             },
             "attrs": {
               "label": {
@@ -192,29 +192,30 @@
                 "ed6bd2bf-7363-4ce0-8eeb-243376e2d859",
                 "0ac85f51-fc46-413d-98e4-c374c1a186ae",
                 "cc88182b-d12c-4f80-9fed-38bde7163f41",
-                "603cf7c5-8f06-45b7-8444-080ff0ff9e1a",
+                "f5cfbea2-0027-4799-bcfe-6f74eabadda6",
+                "effb4db8-6dcd-4b8d-89b8-e14496928241",
                 "789b1f7c-5085-493e-9d75-547ec477b966",
                 "33e70d9a-be74-4ab1-85b7-ecad757a1950",
                 "0d9d59f2-1d59-4fe3-bb00-a9b16e00e217",
                 "06c04d21-15ab-4355-96e8-934e2e9b5185",
                 "9e3736ad-8471-42e2-93bb-d35d2f04689b",
                 "17dc0486-ffe9-4d1d-b34f-a7bbb77b62b6",
-                "978ee18f-ba81-4fb1-9f68-4c5416d9777e",
-                "a767b656-9026-4a87-833e-187dd3acf4d3"
+                "978ee18f-ba81-4fb1-9f68-4c5416d9777e"
               ],
               "containedElements": [
                 "f7f415a6-afa7-4d0d-bf2a-3b01418d0ab9",
                 "79659dc0-c651-4041-a469-1c58fc1b7600",
                 "9c959a35-1f35-4648-8816-0dc6bd50a553",
                 "d79065c6-5617-48e6-b86f-d2ace8062170",
-                "d467e1a2-18b1-40a0-bbaa-255e793043bc"
+                "d467e1a2-18b1-40a0-bbaa-255e793043bc",
+                "12e56ae5-974b-4be4-8dc7-aeba476efcb2"
               ]
             }
           },
           {
             "position": {
-              "x": 1240,
-              "y": 609.9999999999995
+              "x": 1241.9999999999995,
+              "y": 609.9999999999998
             },
             "size": {
               "width": 470,
@@ -1967,7 +1968,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -2025,7 +2027,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+                "788413a7-114a-4a1d-a9ed-aa7931801669"
               ]
             },
             "labels": [
@@ -2082,9 +2085,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "788413a7-114a-4a1d-a9ed-aa7931801669"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Transaction Reconciliation Data"
@@ -3944,9 +3945,7 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "788413a7-114a-4a1d-a9ed-aa7931801669"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Verified Payment Transaction"
