@@ -54,11 +54,11 @@
           },
           {
             "position": {
-              "x": 245.99999999999955,
-              "y": 579.9999999999999
+              "x": 225.99999999999955,
+              "y": 579.9999999999998
             },
             "size": {
-              "width": 960,
+              "width": 980,
               "height": 260
             },
             "attrs": {
@@ -86,6 +86,81 @@
                 "64cadd4a-00f6-4edf-b55c-0861c5753df5",
                 "246fdb3d-312a-4f31-afbe-00a47c393ad5",
                 "f0ede04f-db96-4b64-a992-a1164af155ca"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 224.99999999999977,
+              "y": 249.00000000000034
+            },
+            "size": {
+              "width": 230,
+              "height": 240
+            },
+            "attrs": {
+              "label": {
+                "text": "Internal Role & Privilege Tiers"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "d9fda0aa-e859-461d-94cb-eab92edc6f7e",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Internal Role & Privilege Tiers",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "fbaaa8c4-b4a8-46a9-91d7-998b3461a7a8",
+                "9e3736ad-8471-42e2-93bb-d35d2f04689b"
+              ],
+              "containedElements": [
+                "444936d3-16b2-40fe-8b88-f1ef25448124",
+                "3790abd7-419d-4e60-bb46-d20d67e995f4"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 600.9999999999999,
+              "y": 30
+            },
+            "size": {
+              "width": 490,
+              "height": 200
+            },
+            "attrs": {
+              "label": {
+                "text": "Branch Network       "
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "6cfc184c-2616-4f5e-aeca-aec9370de78c",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Branch Network       ",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "c35fbb4e-b6ac-4bf6-a187-4c08a4418b08",
+                "365ffda3-00b3-40d6-93f8-ba646b9bc092",
+                "ed6bd2bf-7363-4ce0-8eeb-243376e2d859",
+                "0ac85f51-fc46-413d-98e4-c374c1a186ae",
+                "cc88182b-d12c-4f80-9fed-38bde7163f41",
+                "b1378ac8-cbdd-4e5b-8c44-cf9a3769ea8b",
+                "f5cfbea2-0027-4799-bcfe-6f74eabadda6",
+                "effb4db8-6dcd-4b8d-89b8-e14496928241",
+                "fbaaa8c4-b4a8-46a9-91d7-998b3461a7a8"
+              ],
+              "containedElements": [
+                "e8931e9c-a4ac-41c2-8ff4-8d12d2a46d83",
+                "b4f68cef-2d8e-4bb4-b949-a9ea856e09e3"
               ]
             }
           },
@@ -559,8 +634,8 @@
           },
           {
             "position": {
-              "x": 470,
-              "y": 296
+              "x": 270,
+              "y": 306
             },
             "size": {
               "width": 120,
@@ -676,8 +751,8 @@
           },
           {
             "position": {
-              "x": 470,
-              "y": 410
+              "x": 270,
+              "y": 400
             },
             "size": {
               "width": 120,
@@ -1186,7 +1261,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "ff1465d8-31a6-48fb-97d4-c1f13c314a9a"
+                "ff1465d8-31a6-48fb-97d4-c1f13c314a9a",
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
               ]
             },
             "labels": [
@@ -1333,7 +1409,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "\tCustomer Loyalty Lookup"
@@ -1385,7 +1463,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "Customer Loyalty\nInformation"
@@ -1437,7 +1517,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "POS Transaction \nBatch"
@@ -1583,7 +1665,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "Inventory Synchronisation \nResponse"
@@ -1739,7 +1823,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "ff1465d8-31a6-48fb-97d4-c1f13c314a9a"
+                "ff1465d8-31a6-48fb-97d4-c1f13c314a9a",
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
               ]
             },
             "labels": [
@@ -1792,7 +1877,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "QR Payment Request"
@@ -1848,7 +1935,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "Payment Status / Confirmation"
@@ -2184,7 +2273,10 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "d9fda0aa-e859-461d-94cb-eab92edc6f7e",
+                "6cfc184c-2616-4f5e-aeca-aec9370de78c"
+              ]
             },
             "labels": [
               "Checkout \nOperations"
@@ -2283,7 +2375,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "d9fda0aa-e859-461d-94cb-eab92edc6f7e"
+              ]
             },
             "labels": [
               "Administrator Access\nRequest"
