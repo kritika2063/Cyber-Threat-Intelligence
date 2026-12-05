@@ -2471,6 +2471,53 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Store Document\nContext",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Store Document\nContext"
+            ],
+            "id": "d90e9de9-600c-4612-b95b-5a83af132500",
+            "source": {
+              "cell": "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+              "port": "c04bd8b1-251d-4db2-ba81-2ead39db27f2"
+            },
+            "target": {
+              "cell": "f0ede04f-db96-4b64-a992-a1164af155ca",
+              "port": "3fc85895-79e7-47f2-bcb5-bf12d667db2d"
+            },
+            "vertices": []
+          },
+          {
             "position": {
               "x": 440,
               "y": 690
@@ -3208,7 +3255,7 @@
           },
           {
             "position": {
-              "x": 1113,
+              "x": 1143,
               "y": 710
             },
             "size": {
@@ -3217,7 +3264,7 @@
             },
             "attrs": {
               "text": {
-                "text": "AI VePrompt Context Store"
+                "text": "AI Prompt \nContext Store"
               },
               "topLine": {
                 "strokeWidth": 1.5,
