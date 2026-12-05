@@ -2076,7 +2076,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Supplier Invoice\nand delivery information",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2090,7 +2090,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Supplier Invoice\nand delivery information"
             ],
             "id": "06c04d21-15ab-4355-96e8-934e2e9b5185",
             "source": {
@@ -2103,12 +2103,12 @@
             },
             "vertices": [
               {
-                "x": 2100,
+                "x": 2070,
                 "y": 782
               },
               {
-                "x": 2150,
-                "y": 670
+                "x": 2130,
+                "y": 680
               }
             ]
           },
