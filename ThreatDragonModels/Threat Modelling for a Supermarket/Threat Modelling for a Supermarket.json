@@ -2682,6 +2682,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Tax Reporting",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Tax Reporting"
+            ],
+            "id": "0bc68cdd-142f-4b4a-818f-1baec6673205",
+            "source": {
+              "cell": "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+              "port": "63e0202c-4c4e-444d-9d9b-4d8da194fdce"
+            },
+            "target": {
+              "cell": "5edd3117-36b8-4424-bd33-30d55af3ab2d",
+              "port": "5557fed6-fa16-4eea-bf07-92ea6fd0b5be"
+            },
+            "vertices": [
+              {
+                "x": 1190,
+                "y": 620
+              }
+            ]
+          },
+          {
             "position": {
               "x": 270,
               "y": 670
