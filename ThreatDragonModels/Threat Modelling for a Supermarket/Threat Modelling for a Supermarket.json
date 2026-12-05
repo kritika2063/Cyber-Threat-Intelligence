@@ -2320,6 +2320,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "RBAC Permissions",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "RBAC Permissions"
+            ],
+            "id": "acbd10eb-a08a-431e-a9f0-dc3fc68f2665",
+            "source": {
+              "cell": "d79065c6-5617-48e6-b86f-d2ace8062170",
+              "port": "ff6a7bae-0f7a-4945-8120-bd811795b588"
+            },
+            "target": {
+              "cell": "79659dc0-c651-4041-a469-1c58fc1b7600",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "vertices": [
+              {
+                "x": 1540,
+                "y": 370
+              }
+            ]
+          },
+          {
             "position": {
               "x": 595,
               "y": 600
