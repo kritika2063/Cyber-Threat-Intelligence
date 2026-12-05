@@ -171,8 +171,8 @@
           },
           {
             "position": {
-              "x": 190,
-              "y": 550
+              "x": 1320,
+              "y": 660
             },
             "size": {
               "width": 120,
@@ -1722,7 +1722,17 @@
                 "x": 530,
                 "y": 180
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -2438,7 +2448,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Store Document\nContext",
+              "name": "Store Document Context",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2452,7 +2462,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Store Document\nContext"
+              "Store Document Context"
             ],
             "id": "d90e9de9-600c-4612-b95b-5a83af132500",
             "source": {
@@ -2514,6 +2524,58 @@
               {
                 "x": 910,
                 "y": 820
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Retrieve Prompt\nContext",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Retrieve Prompt\nContext"
+            ],
+            "id": "6f849e8d-e47e-4840-ac0f-f88dab27fd8f",
+            "source": {
+              "cell": "f0ede04f-db96-4b64-a992-a1164af155ca",
+              "port": "3fc85895-79e7-47f2-bcb5-bf12d667db2d"
+            },
+            "target": {
+              "cell": "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+              "port": "c04bd8b1-251d-4db2-ba81-2ead39db27f2"
+            },
+            "vertices": [
+              {
+                "x": 890,
+                "y": 750
               }
             ]
           },
