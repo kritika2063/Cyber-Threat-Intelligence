@@ -55,7 +55,7 @@
           {
             "position": {
               "x": 235.99999999999955,
-              "y": 579.9999999999998
+              "y": 609.9999999999998
             },
             "size": {
               "width": 980,
@@ -79,7 +79,8 @@
               "crossingFlows": [
                 "17dc0486-ffe9-4d1d-b34f-a7bbb77b62b6",
                 "978ee18f-ba81-4fb1-9f68-4c5416d9777e",
-                "0bc68cdd-142f-4b4a-818f-1baec6673205"
+                "0bc68cdd-142f-4b4a-818f-1baec6673205",
+                "a39d92ba-aa8f-445e-acd3-b5906d243fce"
               ],
               "containedElements": [
                 "64cadd4a-00f6-4edf-b55c-0861c5753df5",
@@ -165,11 +166,11 @@
           },
           {
             "position": {
-              "x": 1241.9999999999995,
-              "y": 30.00000000000034
+              "x": 1215.9999999999995,
+              "y": 30
             },
             "size": {
-              "width": 810,
+              "width": 800,
               "height": 560
             },
             "attrs": {
@@ -215,10 +216,10 @@
           {
             "position": {
               "x": 1241.9999999999995,
-              "y": 609.9999999999998
+              "y": 639.9999999999998
             },
             "size": {
-              "width": 470,
+              "width": 460,
               "height": 230
             },
             "attrs": {
@@ -241,7 +242,8 @@
                 "33e70d9a-be74-4ab1-85b7-ecad757a1950",
                 "0d9d59f2-1d59-4fe3-bb00-a9b16e00e217",
                 "06c04d21-15ab-4355-96e8-934e2e9b5185",
-                "0bc68cdd-142f-4b4a-818f-1baec6673205"
+                "0bc68cdd-142f-4b4a-818f-1baec6673205",
+                "a39d92ba-aa8f-445e-acd3-b5906d243fce"
               ],
               "containedElements": [
                 "e2fbfa92-d421-48ba-b858-2fb8bbc53ebd",
@@ -370,7 +372,7 @@
           {
             "position": {
               "x": 1320,
-              "y": 660
+              "y": 692
             },
             "size": {
               "width": 120,
@@ -2931,6 +2933,61 @@
               {
                 "x": 1190,
                 "y": 620
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Untrusted Vendor Attachment",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "fba632b7-0b49-46c2-9773-7141711a988a",
+                "aa395731-23e3-4494-bb31-e820bca8c459"
+              ]
+            },
+            "labels": [
+              "Untrusted Vendor Attachment"
+            ],
+            "id": "a39d92ba-aa8f-445e-acd3-b5906d243fce",
+            "source": {
+              "cell": "683af7be-d706-46ed-90bc-5056408258d3",
+              "port": "1c8937b1-f6c4-401c-b20e-e26ad60a5c18"
+            },
+            "target": {
+              "cell": "64cadd4a-00f6-4edf-b55c-0861c5753df5",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "vertices": [
+              {
+                "x": 910,
+                "y": 840
               }
             ]
           },
