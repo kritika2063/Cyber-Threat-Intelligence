@@ -30,7 +30,7 @@
             },
             "attrs": {
               "label": {
-                "text": "TB1: Customer Edge"
+                "text": "Customer Edge"
               }
             },
             "visible": true,
@@ -39,7 +39,7 @@
             "id": "ff1465d8-31a6-48fb-97d4-c1f13c314a9a",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TB1: Customer Edge",
+              "name": "Customer Edge",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -134,7 +134,7 @@
             },
             "attrs": {
               "label": {
-                "text": "TB2: Branch Network       "
+                "text": "TB: Branch Network       "
               }
             },
             "visible": true,
@@ -143,7 +143,7 @@
             "id": "6cfc184c-2616-4f5e-aeca-aec9370de78c",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TB2: Branch Network       ",
+              "name": "TB: Branch Network       ",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -175,7 +175,7 @@
             },
             "attrs": {
               "label": {
-                "text": "TB3: HQ Core"
+                "text": "TB2: HQ Core"
               }
             },
             "visible": true,
@@ -184,7 +184,7 @@
             "id": "788413a7-114a-4a1d-a9ed-aa7931801669",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TB3: HQ Core",
+              "name": "TB2: HQ Core",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -225,7 +225,7 @@
             },
             "attrs": {
               "label": {
-                "text": "External  Systems"
+                "text": "TB3: External  Systems"
               }
             },
             "visible": true,
@@ -234,7 +234,7 @@
             "id": "aa395731-23e3-4494-bb31-e820bca8c459",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "External  Systems",
+              "name": "TB3: External  Systems",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
