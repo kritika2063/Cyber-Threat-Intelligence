@@ -2212,6 +2212,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Administrator Access\nRequest",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Administrator Access\nRequest"
+            ],
+            "id": "9e3736ad-8471-42e2-93bb-d35d2f04689b",
+            "source": {
+              "cell": "3790abd7-419d-4e60-bb46-d20d67e995f4",
+              "port": "ddaa3ca6-910c-467f-b398-b295f334c25e"
+            },
+            "target": {
+              "cell": "79659dc0-c651-4041-a469-1c58fc1b7600",
+              "port": "5a0010bf-454d-438e-9798-0bac5e31a5ca"
+            },
+            "vertices": [
+              {
+                "x": 910,
+                "y": 266
+              }
+            ]
+          },
+          {
             "position": {
               "x": 595,
               "y": 600
