@@ -134,7 +134,7 @@
             },
             "attrs": {
               "label": {
-                "text": "TB: Branch Network       "
+                "text": "TB 1: Branch Network       "
               }
             },
             "visible": true,
@@ -143,7 +143,7 @@
             "id": "6cfc184c-2616-4f5e-aeca-aec9370de78c",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TB: Branch Network       ",
+              "name": "TB 1: Branch Network       ",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -970,8 +970,8 @@
                 "text": "POS \nCheckout \nService"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1068,12 +1068,26 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "dfdee30e-bfd5-4d84-b04b-9ec6ffc0565c",
+                  "title": "Unauthorised POS Session Hijacking",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "An attacker obtains or hijacks an authenticated cashier session through compromised credentials, session theft or inadequate session management. The attacker uses the compromised session to perform unauthorised checkout operations, access customer loyalty information or manipulate transactions.",
+                  "mitigation": "Implement automatic session expiration, proper session misconfiguration, requiring re-authentication for every sensitive operations. Also implement least privilege mechanisms on services. Use secure session tokens and cookie controls.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 5,
+                  "score": "12"
+                }
+              ]
             },
             "children": [
               "9aaa5840-fe65-45c9-a14a-e921b9fcb59c"
@@ -1093,8 +1107,8 @@
                 "text": "Inventory \nSync \nWorker"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1191,12 +1205,26 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "2af42e3c-ef93-4fbe-99ca-82b0b6a9e1c8",
+                  "title": "Inventory Sync Worker Denial of Service",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "An attacker overwhelms the Inventory Sync Worker with excessive synchronisation requests or malformed transaction batches. The resulting resource exhaustion may prevent legitimate branch inventory updates from being processed, causing delays and inconsistencies between branch and central inventory records.",
+                  "mitigation": "Validate incoming batches before processing while, applying request rate limiting.Monitor worker health and queue depth and also, implement retry and recovery mechanisms.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 7,
+                  "score": "13"
+                }
+              ]
             }
           },
           {
@@ -1213,8 +1241,8 @@
                 "text": "HRM Auth \nService"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1311,12 +1339,33 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "49e37478-d584-446c-b74f-4c7607034924",
+                  "title": "HRM Authentication and RBAC Bypass",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "An attacker exploits weaknesses in employee authentication or role validation to access HRM functionality beyond their authorised privileges. This may expose confidential employee records or enable unauthorised modifications to payroll and employee information.",
+                  "mitigation": "Enforcing MFA for privileged accounts while implementing proper server-side RBAC tests. Apply least-privilege permissions and review employee access periodically. Properly implement authentications and activities logs just in case something happens.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 10,
+                  "score": "12"
+                }
+              ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -2822,7 +2871,17 @@
                 "x": 1350,
                 "y": 520
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -2996,6 +3055,10 @@
             },
             "vertices": [
               {
+                "x": 920,
+                "y": 840
+              },
+              {
                 "x": 910,
                 "y": 840
               }
@@ -3074,8 +3137,8 @@
                 "text": "OCR \nIngestion \nPipeline"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3172,12 +3235,26 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "b4e9aba6-d2d6-413b-ba5d-8797427fadf2",
+                  "title": "Indirect Prompt Injection Through Vendor Documents",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "A malicious supplier may include malicious instructions within an invoice PDF or email attachment. The OCR Ingestion Pipeline extracts the document contents and passes them to the Auto-Invoicing AI Agent Orchestrator. The agent may interpret malicious document content as instructions rather than untrusted data, potentially manipulating its processing decisions or triggering unauthorised ERP operations.",
+                  "mitigation": "Treat all external vendor documents as untrusted input while separate system instructions from extracted document content. Some other mitigations may be:\nImplement document validation and sanitisation.\nEnforce strict allow listed tool permissions.\nRequire human approval for sensitive financial operations.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 1,
+                  "score": "13"
+                }
+              ]
             }
           },
           {
@@ -3194,8 +3271,8 @@
                 "text": "Auto-Invoicing \nAI Agent \nOrchestrator"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3292,12 +3369,52 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "dfd630a9-d8b2-40a6-a13a-6f677d8231cd",
+                  "title": "Fraudulent Goods Received Note (GRN) Injection",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "A malicious supplier or insider submits a fabricated or manipulated Goods Received Note (GRN) containing false delivery quantities, product details or receiving information. The OCR pipeline extracts the fraudulent data, which is subsequently processed by the AI agent. If the extracted GRN information is accepted without independent verification against authorised procurement and receiving records, fraudulent invoices may be approved and inventory records manipulated.",
+                  "mitigation": "Implementing a three way check to compare each Goods Received Notes (GRNs)  with Purchase orders and actual vendor invoices. Moreover, manual approval may be implemented for all GRNs validations. ",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 2,
+                  "score": "12"
+                },
+                {
+                  "id": "9c469959-addb-49f6-baca-b22b20537c97",
+                  "title": "Hallucinated Tax and Line-Item Extraction",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "The AI agent incorrectly interprets or generates invoice information, including product quantities, unit prices, tax rates and line-item totals. These hallucinated values may be incorporated into financial records or VAT submissions without sufficient verification, resulting in inaccurate accounting, tax reporting and payment decisions.",
+                  "mitigation": "Manually validate the extracted information against received invoices, while applying deterministic arithmetic and tax calculations. Manually check supplier, product and tax information against ERP records. Require human verification of low-confidence or high-value invoices.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 3,
+                  "score": "12"
+                },
+                {
+                  "id": "eb2ab88d-3ec4-4fed-847c-891e5a2753ac",
+                  "title": "Excessive AI Agent Privileges",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "The Auto-Invoicing AI Agent Orchestrator possesses excessive permissions to access or modify privileged ERP records and financial operations. If the agent is manipulated through malicious document instructions, compromised context or incorrect decision-making, it may execute unauthorised invoice approvals, modify financial records or trigger procurement operations without sufficient human authorisation.",
+                  "mitigation": "Enforce least-privilege access for AI tools while assigning read-only permissions wherever possible. Require dual authorisation for sensitive financial modifications and maintain non-removable and non-modifiable AI logs.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 4,
+                  "score": "13"
+                }
+              ]
             }
           },
           {
@@ -3314,11 +3431,13 @@
                 "text": "Branch Local \nPOS DB"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3415,13 +3534,27 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "cc7bdc0c-fa19-43f9-a404-9015dcde8244",
+                  "title": "POS Transaction Manipulation",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker or malicious insider manipulates transaction amounts, discounts, product quantities or transaction records during checkout processing or before records are stored in the Branch Local POS DB. This may result in fraudulent sales records, revenue loss and inaccurate inventory calculations.",
+                  "mitigation": "Implement server-side transaction validation, Restrict discount and refund permissions, Apply transaction integrity checks, Maintain immutable transaction audit logs, and Require supervisor approval for exceptional discounts and refunds.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 6,
+                  "score": "12"
+                }
+              ]
             }
           },
           {
@@ -3438,11 +3571,13 @@
                 "text": "Central \nInventory DB"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3539,13 +3674,27 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "1354c60a-5e33-41c0-bbe2-5edc5baf5ba4",
+                  "title": "Unauthorised Central Inventory Database Modification",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker exploits excessive database permissions, compromised service credentials or insufficient access controls to modify central inventory records. Unauthorised changes to stock quantities or product information may affect inventory synchronisation, automated reordering and procurement decisions.",
+                  "mitigation": "Enforce least-privilege database permissions and monitor the modifications of database. Maintain audit logs and backups while validating any operations against approved transactions only.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 9,
+                  "score": "12"
+                }
+              ]
             }
           },
           {
@@ -3934,8 +4083,8 @@
                 "text": "FonePay \nWebhook \nHandler"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4032,12 +4181,26 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "e4400029-eba2-4273-b327-2de8a0656a02",
+                  "title": "Payment Transaction Replay",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "An attacker captures a legitimate payment callback and resubmits it to the Fonepay Webhook Handler. Without appropriate replay protection and idempotency mechanisms, the system may process the same payment notification multiple times, causing duplicate transaction updates or reconciliation",
+                  "mitigation": "Implement idempotency keys for maintaining unique gateway transaction identifiers. Validate callback timestamps and nonces where supported and use it to reject duplicate payment notifications.",
+                  "modelType": "default",
+                  "new": false,
+                  "number": 8,
+                  "score": "13"
+                }
+              ]
             }
           },
           {
@@ -4110,6 +4273,6 @@
     ],
     "diagramTop": 2,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 10
   }
 }
