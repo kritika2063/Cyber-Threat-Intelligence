@@ -212,6 +212,13 @@
                 "d467e1a2-18b1-40a0-bbaa-255e793043bc",
                 "12e56ae5-974b-4be4-8dc7-aeba476efcb2"
               ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -1359,13 +1366,6 @@
                   "score": "12"
                 }
               ]
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -2871,17 +2871,7 @@
                 "x": 1350,
                 "y": 520
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -3695,6 +3685,13 @@
                   "score": "12"
                 }
               ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
