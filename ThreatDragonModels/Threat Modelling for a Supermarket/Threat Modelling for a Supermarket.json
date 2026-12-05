@@ -2391,58 +2391,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Untrusted PDF attachment",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Untrusted PDF attachment"
-            ],
-            "id": "37e478e1-27b5-4d52-a591-c4a85027639f",
-            "source": {
-              "cell": "683af7be-d706-46ed-90bc-5056408258d3",
-              "port": "e69ab96a-bde2-4957-a1af-90fb918b08ed"
-            },
-            "target": {
-              "cell": "64cadd4a-00f6-4edf-b55c-0861c5753df5",
-              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
-            },
-            "vertices": [
-              {
-                "x": 1030,
-                "y": 850
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "OCR Extracted Invoice",
               "description": "",
               "outOfScope": false,
@@ -2518,9 +2466,61 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Untrusted Vendor Attachment",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Untrusted Vendor Attachment"
+            ],
+            "id": "ae27ec94-9786-4945-9e4b-13a25db5bcbe",
+            "source": {
+              "cell": "64cadd4a-00f6-4edf-b55c-0861c5753df5",
+              "port": "80e15e1f-786c-41b8-b8ab-afb58a00b658"
+            },
+            "target": {
+              "cell": "683af7be-d706-46ed-90bc-5056408258d3",
+              "port": "e69ab96a-bde2-4957-a1af-90fb918b08ed"
+            },
+            "vertices": [
+              {
+                "x": 910,
+                "y": 820
+              }
+            ]
+          },
+          {
             "position": {
-              "x": 440,
-              "y": 690
+              "x": 270,
+              "y": 670
             },
             "size": {
               "width": 100,
@@ -2639,8 +2639,8 @@
           },
           {
             "position": {
-              "x": 810,
-              "y": 690
+              "x": 660,
+              "y": 670
             },
             "size": {
               "width": 100,
@@ -3255,8 +3255,8 @@
           },
           {
             "position": {
-              "x": 1143,
-              "y": 710
+              "x": 1013,
+              "y": 690
             },
             "size": {
               "width": 120,
