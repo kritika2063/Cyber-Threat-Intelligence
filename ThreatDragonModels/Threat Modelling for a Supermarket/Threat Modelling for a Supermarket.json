@@ -54,6 +54,43 @@
           },
           {
             "position": {
+              "x": 245.99999999999955,
+              "y": 579.9999999999999
+            },
+            "size": {
+              "width": 960,
+              "height": 260
+            },
+            "attrs": {
+              "label": {
+                "text": "AI Agent & ERP"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "fba632b7-0b49-46c2-9773-7141711a988a",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "AI Agent & ERP",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "ae27ec94-9786-4945-9e4b-13a25db5bcbe",
+                "17dc0486-ffe9-4d1d-b34f-a7bbb77b62b6",
+                "978ee18f-ba81-4fb1-9f68-4c5416d9777e",
+                "0bc68cdd-142f-4b4a-818f-1baec6673205"
+              ],
+              "containedElements": [
+                "64cadd4a-00f6-4edf-b55c-0861c5753df5",
+                "246fdb3d-312a-4f31-afbe-00a47c393ad5",
+                "f0ede04f-db96-4b64-a992-a1164af155ca"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": 260,
               "y": 100
             },
@@ -2496,7 +2533,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "fba632b7-0b49-46c2-9773-7141711a988a"
+              ]
             },
             "labels": [
               "Untrusted Vendor Attachment"
@@ -2600,7 +2639,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "fba632b7-0b49-46c2-9773-7141711a988a"
+              ]
             },
             "labels": [
               "ERP Purchase order and \nInvoice Record"
@@ -2652,7 +2693,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "fba632b7-0b49-46c2-9773-7141711a988a"
+              ]
             },
             "labels": [
               "ERP Validation Result"
@@ -2712,7 +2755,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "fba632b7-0b49-46c2-9773-7141711a988a"
+              ]
             },
             "labels": [
               "Tax Reporting"
