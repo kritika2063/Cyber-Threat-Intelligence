@@ -30,7 +30,7 @@
             },
             "attrs": {
               "label": {
-                "text": "Customer Edge"
+                "text": "TB1: Customer Edge"
               }
             },
             "visible": true,
@@ -39,7 +39,7 @@
             "id": "ff1465d8-31a6-48fb-97d4-c1f13c314a9a",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "Customer Edge",
+              "name": "TB1: Customer Edge",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -63,7 +63,7 @@
             },
             "attrs": {
               "label": {
-                "text": "AI Agent & ERP"
+                "text": "TB5: AI Agent & ERP"
               }
             },
             "visible": true,
@@ -72,7 +72,7 @@
             "id": "fba632b7-0b49-46c2-9773-7141711a988a",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "AI Agent & ERP",
+              "name": "TB5: AI Agent & ERP",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -95,12 +95,12 @@
               "y": 249.00000000000034
             },
             "size": {
-              "width": 230,
+              "width": 260,
               "height": 240
             },
             "attrs": {
               "label": {
-                "text": "Internal Role & Privilege Tiers"
+                "text": "TB4: Internal Role & Privilege Tiers"
               }
             },
             "visible": true,
@@ -109,7 +109,7 @@
             "id": "d9fda0aa-e859-461d-94cb-eab92edc6f7e",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "Internal Role & Privilege Tiers",
+              "name": "TB4: Internal Role & Privilege Tiers",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -134,7 +134,7 @@
             },
             "attrs": {
               "label": {
-                "text": "Branch Network       "
+                "text": "TB2: Branch Network       "
               }
             },
             "visible": true,
@@ -143,7 +143,7 @@
             "id": "6cfc184c-2616-4f5e-aeca-aec9370de78c",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "Branch Network       ",
+              "name": "TB2: Branch Network       ",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -175,7 +175,7 @@
             },
             "attrs": {
               "label": {
-                "text": "HQ Core"
+                "text": "TB3: HQ Core"
               }
             },
             "visible": true,
@@ -184,7 +184,7 @@
             "id": "788413a7-114a-4a1d-a9ed-aa7931801669",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "HQ Core",
+              "name": "TB3: HQ Core",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
